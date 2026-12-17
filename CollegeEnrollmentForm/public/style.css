@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #243247;
+}
+
+/* Header */
+header {
+    background: #172f50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h2 {
+    margin-bottom: 7px;
+}
+
+/* Homepage */
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: white;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #172f50;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #65748b;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+button {
+    background: #2463a6;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #174879;
+}
+
+/* Form */
+.form-section {
+    display: none;
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.form-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #172f50;
+}
+
+form label {
+    display: block;
+    margin: 13px 0 7px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccd4df;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form input:focus,
+form select:focus {
+    outline: 2px solid #8bb8eb;
+    border-color: #2463a6;
+}
+
+/* Form buttons */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.reset-btn {
+    background: #64748b;
+}
+
+/* Response message */
+#message {
+    margin-top: 18px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #172f50;
+    color: white;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Responsive design */
+@media (max-width: 650px) {
+    .form-section {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+}
+
